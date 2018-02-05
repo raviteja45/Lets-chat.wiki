@@ -1,3 +1,3 @@
 # letschat
 
-"letschat" lets you to expand your friends list with the friend suggestions whom you can chat instantaneously.
+"letschat" lets you to expand your friends list with the friend suggestions whom you can chat instantaneously. Designed with Java, smack and Openfire.
